@@ -1,0 +1,64 @@
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/README.md.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-12
+plugins/java-repo/.codex-plugin/plugin.json
+  s_dfd64398581267::t_bea7345f76269e 1-12
+plugins/java-repo/skills/wire-java-mysql/SKILL.md
+  s_dfd64398581267::t_bea7345f76269e 1-11
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/library/dependencies.gradle.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-5
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/library/ProjectInfoTest.java.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-12
+plugins/java-repo/skills/bootstrap-java-repo/scripts/scaffold.py
+  s_dfd64398581267::t_8e55c2d6f26d63 1-99
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/library/ProjectInfo.java.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-9
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/settings.gradle.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1
+README.md
+  s_dfd64398581267::t_bea7345f76269e 17-28
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/spring-boot/dependencies.gradle.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-6
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/spring-boot/Application.java.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-11
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/spring-boot/ApplicationTest.java.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-22
+plugins/java-repo/.claude-plugin/plugin.json
+  s_dfd64398581267::t_bea7345f76269e 1-8
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/spring-boot/HealthController.java.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-14
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/gitignore.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-8
+plugins/java-repo/skills/bootstrap-java-repo/SKILL.md
+  s_dfd64398581267::t_bea7345f76269e 1-18
+plugins/java-repo/skills/develop-java-repo/SKILL.md
+  s_dfd64398581267::t_bea7345f76269e 1-13
+plugins/java-repo/skills/develop-java-repo/references/service-patterns.md
+  s_dfd64398581267::t_bea7345f76269e 1-25
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/Makefile.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-23
+.claude-plugin/marketplace.json
+  s_dfd64398581267::t_bea7345f76269e 15-20
+plugins/java-repo/skills/bootstrap-java-repo/references/build-and-test.md
+  s_dfd64398581267::t_bea7345f76269e 1-2,4-24
+  s_dfd64398581267::t_cc524fef80e78d 3
+plugins/java-repo/skills/wire-java-mysql/references/mysql.md
+  s_dfd64398581267::t_bea7345f76269e 1-32
+plugins/java-repo/skills/bootstrap-java-repo/assets/starter/build.gradle.tmpl
+  s_dfd64398581267::t_8e55c2d6f26d63 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "845d5ce8a2dec3a226f8bd0c9a68af396cf4f811",
+  "prompts": {},
+  "sessions": {
+    "s_dfd64398581267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28509-55f4-7933-ae35-797809f1070c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Abhishek Varshney <abhishekvrshny@gmail.com>"
+    }
+  }
+}
