@@ -1,0 +1,39 @@
+plugins/python-repo/skills/bootstrap-python-repo/scripts/scaffold.py
+  s_dfd64398581267::t_cd3d65319b470c 67
+plugins/python-repo/skills/wire-python-postgres/references/postgres.md
+  s_dfd64398581267::t_cd3d65319b470c 5,16
+plugins/java-repo/skills/bootstrap-java-repo/scripts/scaffold.py
+  s_dfd64398581267::t_cd3d65319b470c 77,79
+plugins/java-repo/skills/wire-java-mysql/references/mysql.md
+  s_dfd64398581267::t_cd3d65319b470c 32
+plugins/java-repo/skills/develop-java-repo/SKILL.md
+  s_dfd64398581267::t_cd3d65319b470c 3,8,10,12
+plugins/java-repo/skills/develop-java-repo/references/service-patterns.md
+  s_dfd64398581267::t_cd3d65319b470c 5
+plugins/python-repo/skills/develop-python-repo/references/service-patterns.md
+  s_dfd64398581267::t_cd3d65319b470c 5,7
+plugins/java-repo/skills/bootstrap-java-repo/references/build-and-test.md
+  s_dfd64398581267::t_cd3d65319b470c 9
+plugins/java-repo/skills/bootstrap-java-repo/SKILL.md
+  s_dfd64398581267::t_cd3d65319b470c 9,12-13,18
+plugins/python-repo/skills/bootstrap-python-repo/SKILL.md
+  s_dfd64398581267::t_cd3d65319b470c 9,12,17
+plugins/python-repo/skills/bootstrap-python-repo/references/build-and-test.md
+  s_dfd64398581267::t_cd3d65319b470c 9,14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "cab90e2a6da205d8c2e1f8840a2b8c0cef97fa67",
+  "prompts": {},
+  "sessions": {
+    "s_dfd64398581267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28509-55f4-7933-ae35-797809f1070c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Abhishek Varshney <abhishekvrshny@gmail.com>"
+    }
+  }
+}
