@@ -12,6 +12,12 @@
       "description": "Bootstrap Python packages and FastAPI services, implement features, and add PostgreSQL persistence.",
       "source": "./plugins/python-repo",
       "category": "Developer Tools"
+    },
+    {
+      "name": "java-repo",
+      "description": "Bootstrap Java libraries and Spring Boot services, develop Java features, and wire MySQL persistence.",
+      "source": "./plugins/java-repo",
+      "category": "Developer Tools"
     }
   ]
 }

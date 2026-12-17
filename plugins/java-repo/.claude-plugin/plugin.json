@@ -1,0 +1,8 @@
+{
+  "name": "java-repo",
+  "version": "0.1.0",
+  "description": "Bootstrap Java libraries and Spring Boot services, develop Java features, and wire MySQL persistence.",
+  "author": {
+    "name": "dotskills"
+  }
+}

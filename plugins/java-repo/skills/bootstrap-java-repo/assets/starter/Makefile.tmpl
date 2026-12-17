@@ -1,0 +1,23 @@
+GRADLE ?= gradle
+GRADLEW ?= ./gradlew
+
+.DEFAULT_GOAL := help
+.PHONY: help prerequisites build test
+
+help:
+	@printf '%s\n' 'make prerequisites  Generate the Wrapper if needed and check the toolchain' \
+	               'make build          Build the artifact and run checks' \
+	               'make test           Run JUnit and write JaCoCo reports'@RUN_HELP@
+
+prerequisites:
+	@if [ ! -x ./gradlew ] || [ ! -f gradle/wrapper/gradle-wrapper.jar ] || [ ! -f gradle/wrapper/gradle-wrapper.properties ]; then \
+	    $(GRADLE) :wrapper; \
+	fi
+	$(GRADLEW) --version
+
+build:
+	$(GRADLEW) build
+
+test:
+	$(GRADLEW) test
+@RUN_TARGET@

@@ -1,0 +1,12 @@
+# @PROJECT@
+
+Use JDK 25. When starting from generated sources, install Gradle 9.8.0 to generate the Wrapper. After the Wrapper files are in the repository, only the JDK is needed to run Gradle.
+
+```sh
+make prerequisites
+make build
+make test
+```
+
+Artifacts are in `build/libs/`. Find test reports in `build/reports/tests/` and coverage in `build/reports/jacoco/`.
+@RUN_DOCS@
