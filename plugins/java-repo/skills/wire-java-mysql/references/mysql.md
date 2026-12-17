@@ -29,4 +29,4 @@ For local development, a Compose service can pin the intended MySQL version, exp
 
 For integration coverage, use a disposable MySQL container, either through the Testcontainers JDBC driver or an explicitly managed container publishing datasource properties to Spring. Apply the same Flyway resources used in production, and test the resulting tables, entity mappings, and write semantics. Use a separately provisioned test database for an override. Ensure migration validation is deterministic on clean and representative existing schemas.
 
-Commerce Platform's working example is `commerce-management`, including `ManagementApplication.java`, `application.properties`, its Flyway resources, and `ManagementSchemaMigrationTest`. Ordering owns its own migration history. Check each application's dependencies and configuration before assuming the presence of SQL files implies runtime wiring.
+Confirm that each application's runtime dependencies and configuration load the intended migrations against its own datasource.

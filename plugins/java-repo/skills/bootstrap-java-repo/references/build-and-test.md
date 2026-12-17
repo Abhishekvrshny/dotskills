@@ -6,7 +6,7 @@ Pin the Gradle Wrapper, Java toolchain, and major build plugins. Use the same Wr
 | --- | --- |
 | `make build` | Run Gradle's `build` lifecycle, including checks and packaging. |
 | `make test` | Run JUnit and write JaCoCo XML and HTML reports. |
-| `./gradlew test --tests 'com.example.SomeTest'` | Run a focused test class or method. |
+| `./gradlew test --tests "$test_selector"` | Run a focused test using its fully qualified class or method name. |
 | `make run` | Run the Spring Boot app locally with `bootRun`. |
 
 Keep Make as a thin wrapper around Gradle. Use Gradle task inputs and dependencies for generation, compilation, and artifact staging so IDEs, local Make targets, and CI agree. Set CI's JDK explicitly and call the same targets. Stage the tested `bootJar` and Dockerfile into the image context with a Gradle `Sync` task if the service ships an image. Keep private repository credentials external and filter repository content to the dependency groups each repository owns. Pinning tools alone does not make a build hermetic.
@@ -20,5 +20,3 @@ Keep Make as a thin wrapper around Gradle. Use Gradle task inputs and dependenci
 ## Add contract generation when needed
 
 For a contract-first service, version the authored OpenAPI spec and shared references. Pin OpenAPI Generator, generate interfaces and DTOs under `build/`, declare the spec and referenced files as task inputs, and make compilation depend on generation. Implement the generated interfaces in handwritten controllers. When the generator filters operation IDs, update that filter when implementing a route. Lint the spec in CI and check actual responses against it. Keep generated code outside handwritten coverage numbers.
-
-Commerce Platform uses these patterns in `settings.gradle`, the root `Makefile`, and `commerce-management/build.gradle`. Its root build aggregates independent builds. Ordering uses subprojects inside its included build for capabilities that ship together.

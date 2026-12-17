@@ -74,9 +74,9 @@ def scaffold(destination: Path, project: str, package: str, kind: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("project", help="Lowercase project slug, such as inventory-api")
+    parser.add_argument("project", help="Lowercase project slug")
     parser.add_argument("destination", type=Path)
-    parser.add_argument("--package", required=True, help="Java package, such as com.example.inventory")
+    parser.add_argument("--package", required=True, help="Dot-separated Java package name")
     parser.add_argument("--kind", choices=("library", "spring-boot"), default="library")
     args = parser.parse_args()
 

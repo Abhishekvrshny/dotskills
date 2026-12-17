@@ -64,7 +64,7 @@ def scaffold(destination: Path, project: str, package: str, kind: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("project", help="A lowercase project slug, for example task-api")
+    parser.add_argument("project", help="A lowercase project slug")
     parser.add_argument("destination", type=Path)
     parser.add_argument("--kind", choices=("package", "fastapi"), default="package")
     args = parser.parse_args()

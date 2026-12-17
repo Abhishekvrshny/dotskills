@@ -2,7 +2,7 @@
 
 ## Separate public contracts from capability behavior
 
-In Commerce Platform, Management owns controller wiring, auth, request and response mapping, and SQL migrations. Merchant and Creative modules own the corresponding service behavior and persistence mappings. A typical request goes from a generated API interface to a handwritten controller and mapper, then to a constructor-injected service and repository. Use this responsibility split in an existing modular service. A small service can keep the same boundaries in packages.
+An application can own controller wiring, authentication, request and response mapping, and schema migration configuration while each capability owns its behavior and persistence mappings. In a contract-first API, a request can travel from a generated interface through a controller and mapper to a service and repository. Keep responsibilities in packages or separate build modules according to the target's structure.
 
 Map transport validation, domain validation, and shared error responses consistently. A PATCH handler needs to distinguish omitted fields from a supplied null when clearing a value is part of the contract. A no-op should preserve audit data if that is the contract. Return DTOs or records from the service and resolve required lazy relationships within the transaction.
 
@@ -21,5 +21,3 @@ Wrap vendor clients, object storage, messaging, and caches behind capability-ori
 | Runtime wiring or filter chain | Spring Boot integration with realistic filter behavior and fake vendor dependencies. |
 | Schema, locking or database types | Run the real migrations and JPA against disposable MySQL. |
 | Public OpenAPI contract | Regenerate and compile bindings, then assert representative response payloads and errors against the authored schema. |
-
-Reference examples in Commerce Platform include `MerchantController` and its mappers, `DefaultMerchantService`, `DefaultCreativeService`, and the shared request and audit context classes. Apply each pattern where the target has the same ownership or failure boundary.
