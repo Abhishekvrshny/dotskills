@@ -1,0 +1,71 @@
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/package/test_smoke.py.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-7
+plugins/python-repo/.claude-plugin/plugin.json
+  s_dfd64398581267::t_debaf988ed45a4 4-7
+  s_dfd64398581267::t_981480841fd017 1-3,8
+README.md
+  s_dfd64398581267::t_981480841fd017 3,5-16,21
+  s_dfd64398581267::t_d859e59ca69e9f 1-2,4,17-18,20
+  s_dfd64398581267::t_e3f4d106185b7a 19
+.claude-plugin/marketplace.json
+  s_dfd64398581267::t_981480841fd017 7,9-13,15-16
+  s_dfd64398581267::t_debaf988ed45a4 14
+  s_dfd64398581267::t_d859e59ca69e9f 1-6,8,17
+plugins/python-repo/.codex-plugin/plugin.json
+  s_dfd64398581267::t_981480841fd017 1-12
+plugins/python-repo/skills/develop-python-repo/SKILL.md
+  s_dfd64398581267::t_981480841fd017 1-14
+plugins/python-repo/skills/develop-python-repo/references/service-patterns.md
+  s_dfd64398581267::t_981480841fd017 1-22
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/Makefile.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-24
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/gitignore.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-11
+plugins/python-repo/skills/bootstrap-python-repo/scripts/scaffold.py
+  s_dfd64398581267::t_09d00d29a044e7 1-5,7-45,47-84
+  s_dfd64398581267::t_debaf988ed45a4 6,46
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/init.py.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/fastapi/test_smoke.py.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 2,5-8,15-16
+  s_dfd64398581267::t_bd09f7e9ca194e 1,4,10-14
+  s_dfd64398581267::t_4c73bc19c8313d 3,9
+plugins/python-repo/skills/wire-python-postgres/SKILL.md
+  s_dfd64398581267::t_981480841fd017 1-11
+AGENTS.md
+  s_dfd64398581267::t_981480841fd017 12
+  s_dfd64398581267::t_debaf988ed45a4 31
+  s_dfd64398581267::t_42d752d5603f66 29-30,33
+  s_dfd64398581267::t_fb0ec6c78975f3 9-11
+  s_dfd64398581267::t_1e5c26b6c65220 13-15,26-28
+  s_dfd64398581267::t_b4aad4c8389857 32
+  s_dfd64398581267::t_8e0789e1e9ce55 1-8,16-25
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/README.md.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-12
+plugins/python-repo/skills/bootstrap-python-repo/SKILL.md
+  s_dfd64398581267::t_981480841fd017 1-18
+plugins/python-repo/skills/wire-python-postgres/references/postgres.md
+  s_dfd64398581267::t_981480841fd017 1-22
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/fastapi/app.py.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-11
+plugins/python-repo/skills/bootstrap-python-repo/assets/starter/pyproject.toml.tmpl
+  s_dfd64398581267::t_09d00d29a044e7 1-19
+plugins/python-repo/skills/bootstrap-python-repo/references/build-and-test.md
+  s_dfd64398581267::t_981480841fd017 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "8ad19ebb5976c07585513d09fb86f145b01bc84d",
+  "prompts": {},
+  "sessions": {
+    "s_dfd64398581267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28509-55f4-7933-ae35-797809f1070c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Abhishek Varshney <abhishekvrshny@gmail.com>"
+    }
+  }
+}
