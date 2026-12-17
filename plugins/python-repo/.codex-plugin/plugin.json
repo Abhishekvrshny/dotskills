@@ -1,0 +1,12 @@
+{
+  "name": "python-repo",
+  "version": "0.1.0",
+  "description": "Bootstrap Python packages and FastAPI services, implement features, and add PostgreSQL persistence.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Python Repository",
+    "shortDescription": "Bootstrap and develop Python repos",
+    "developerName": "dotskills",
+    "category": "Developer Tools"
+  }
+}

@@ -1,0 +1,12 @@
+# @PROJECT@
+
+Requires Python 3.13 or newer and Make.
+
+```sh
+make install
+make build
+make test
+```
+
+Run `make install` again after changing the dependencies. Use `make install PYTHON=python3.14` to select a different supported interpreter when creating the virtual environment. The source package lives in `src/@PACKAGE@/`, tests in `tests/`, and built wheels in `dist/`.
+@RUN_DOCS@

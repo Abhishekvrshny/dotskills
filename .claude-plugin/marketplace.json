@@ -1,0 +1,17 @@
+{
+  "name": "dotskills",
+  "owner": {
+    "name": "dotskills"
+  },
+  "metadata": {
+    "description": "Plugins for Claude Code and Codex."
+  },
+  "plugins": [
+    {
+      "name": "python-repo",
+      "description": "Bootstrap Python packages and FastAPI services, implement features, and add PostgreSQL persistence.",
+      "source": "./plugins/python-repo",
+      "category": "Developer Tools"
+    }
+  ]
+}

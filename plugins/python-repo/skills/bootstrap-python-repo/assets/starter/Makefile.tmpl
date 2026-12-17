@@ -1,0 +1,24 @@
+PYTHON ?= python3.13
+VENV ?= .venv
+VENV_PYTHON := $(VENV)/bin/python
+
+.DEFAULT_GOAL := help
+.PHONY: help install build test
+
+help:
+	@printf '%s\n' 'make install  Create the virtual environment and install dependencies' \
+	               'make build    Build a wheel into dist/' \
+	               'make test     Run pytest'
+
+$(VENV_PYTHON):
+	$(PYTHON) -m venv "$(VENV)"
+
+install: $(VENV_PYTHON)
+	"$(VENV_PYTHON)" -m pip install -e '.[dev]'
+
+build:
+	"$(VENV_PYTHON)" -m build --wheel
+
+test:
+	"$(VENV_PYTHON)" -m pytest
+@RUN_TARGET@

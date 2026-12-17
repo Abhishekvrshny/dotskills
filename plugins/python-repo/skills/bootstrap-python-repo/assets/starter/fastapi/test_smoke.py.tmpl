@@ -1,0 +1,16 @@
+import asyncio
+
+from httpx import ASGITransport, AsyncClient, Response
+
+from @PACKAGE@.app import create_app
+
+
+def test_health() -> None:
+    async def request_health() -> Response:
+        transport = ASGITransport(app=create_app())
+        async with AsyncClient(transport=transport, base_url="http://testserver") as client:
+            return await client.get("/healthz")
+
+    response = asyncio.run(request_health())
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok"}
