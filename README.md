@@ -31,3 +31,4 @@ Select **Java Repository** in the Codex Plugins directory, or run `/plugin insta
 Add a plugin entry to `.claude-plugin/marketplace.json`. This shared catalog is discovered directly by Claude Code and supported by Codex for compatibility. Keep each plugin under `plugins/<plugin-name>/` and include the manifests required by both clients.
 
 See [AGENTS.md](AGENTS.md) for the repository structure and contribution rules.
+
